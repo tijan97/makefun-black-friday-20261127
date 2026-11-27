@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Sifter — Black Friday 2026 deal finder</title>
+<meta name="description" content="37 real Black Friday 2026 deals, each price checked on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Deal Sifter <span>— Black Friday 2026</span></h1>
+    <p>Real deals, checked today, with an honest verdict on each one. Every price below was read from the named source on Black Friday itself — no made-up discounts, no inflated “was” prices taken at face value.</p>
+    <p class="dates">Black Friday: Fri 27 Nov 2026 · Cyber Monday: Mon 30 Nov 2026</p>
+    <div class="stats">
+      <div class="stat"><b>37</b><span>verified deals</span></div>
+      <div class="stat"><b>4</b><span>stores</span></div>
+      <div class="stat"><b>8</b><span>categories</span></div>
+      <div class="stat"><b>$7,563</b><span>total savings if you bought one of each</span></div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="controls" role="search">
+    <label>Search <input id="q" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…"></label>
+    <label>Category <select id="cat"><option value="">All categories</option></select></label>
+    <label>Store <select id="store"><option value="">All stores</option></select></label>
+    <label>Min. discount <select id="disc">
+      <option value="0">Any</option><option value="20">20%+</option><option value="30">30%+</option>
+      <option value="40">40%+</option><option value="50">50%+</option>
+    </select></label>
+    <label>Sort by <select id="sort">
+      <option value="verdict">Best verdict first</option><option value="discount">Biggest % off</option>
+      <option value="saving">Biggest $ saving</option><option value="price">Lowest price</option>
+      <option value="name">Name A–Z</option>
+    </select></label>
+    <button id="reset" type="button">Reset filters</button>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p id="empty" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="legend">
+    <h2>How to read the verdict</h2>
+    <p><span class="signal sig-new-low">New low</span> — the lowest price reported for this product this year.</p>
+    <p><span class="signal sig-strong">Strong price</span> — a real cut on a current model, worth buying now.</p>
+    <p><span class="signal sig-routine">Routine cut</span> — a genuine discount, but this price comes around often.</p>
+    <p><span class="signal sig-thin">Thin deal</span> — a small cut, or a better price for the same kind of item elsewhere on this page.</p>
+    <p id="checked-note"></p>
+  </section>
+</main>
+<footer>
+  <p id="checked-line"></p>
+  <p>Deal Sifter is an independent roundup. Store names belong to their owners. Prices change fast during Black Friday week — always confirm the price at checkout before you buy.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+:root {
+  --ink: #1c2430; --muted: #5b6675; --line: #dfe4ea; --bg: #f6f7f9;
+  --card: #ffffff; --accent: #c2410c; --accent-soft: #fff1e8;
+  --green: #166534; --green-bg: #dcfce7; --amber: #92400e; --amber-bg: #fef3c7;
+  --grey-bg: #e5e7eb; --red: #991b1b; --red-bg: #fee2e2;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
+header.hero { background: #111827; color: #f9fafb; padding: 2.2rem 1.2rem 1.6rem; }
+.hero-inner { max-width: 1080px; margin: 0 auto; }
+.hero h1 { margin: 0 0 .3rem; font-size: 2rem; letter-spacing: -.02em; }
+.hero h1 span { color: #fb923c; }
+.hero p { margin: .2rem 0; color: #d1d5db; max-width: 62ch; }
+.hero .dates { color: #fbbf24; font-weight: 600; }
+.stats { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.stat { background: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: .5rem .9rem; }
+.stat b { display: block; font-size: 1.15rem; color: #fff; }
+.stat span { font-size: .8rem; color: #9ca3af; }
+main { max-width: 1080px; margin: 0 auto; padding: 1.2rem; }
+.controls { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; display: flex; flex-wrap: wrap; gap: .7rem; align-items: end; }
+.controls label { display: flex; flex-direction: column; gap: .25rem; font-size: .8rem; font-weight: 600; color: var(--muted); }
+.controls input, .controls select { font: inherit; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); min-width: 0; }
+.controls input[type="search"] { min-width: 220px; }
+.controls button { font: inherit; padding: .55rem 1rem; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+#count { margin: 1rem .2rem .6rem; color: var(--muted); font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; display: flex; flex-direction: column; gap: .45rem; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.cat { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.badge { background: var(--accent); color: #fff; font-weight: 800; border-radius: 999px; padding: .15rem .6rem; font-size: .85rem; }
+.card h3 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.store { margin: 0; font-weight: 700; color: var(--accent); }
+.prices { margin: 0; }
+.sale { font-size: 1.4rem; font-weight: 800; }
+.usual { text-decoration: line-through; color: var(--muted); margin-left: .3rem; }
+.save { color: var(--green); font-weight: 700; margin-left: .3rem; }
+.signal { margin: 0; font-weight: 700; font-size: .85rem; display: inline-block; align-self: flex-start; padding: .15rem .55rem; border-radius: 999px; }
+.sig-new-low { background: var(--green-bg); color: var(--green); }
+.sig-strong { background: #dbeafe; color: #1e40af; }
+.sig-routine { background: var(--amber-bg); color: var(--amber); }
+.sig-thin { background: var(--red-bg); color: var(--red); }
+.why { margin: 0; font-size: .92rem; }
+.checked { margin: 0; font-size: .78rem; color: var(--muted); }
+.cta { margin-top: auto; display: inline-block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: .6rem .8rem; border-radius: 9px; }
+.cta:hover { background: #9a3412; }
+#empty { text-align: center; color: var(--muted); padding: 2rem; }
+.legend { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; margin-top: 1.4rem; }
+.legend h2 { margin: 0 0 .4rem; font-size: 1.05rem; }
+.legend p { margin: .3rem 0; font-size: .92rem; }
+.legend .signal { margin-right: .3rem; }
+footer { max-width: 1080px; margin: 0 auto; padding: 0 1.2rem 2rem; color: var(--muted); font-size: .85rem; }
+@media (max-width: 640px) {
+  .hero h1 { font-size: 1.5rem; }
+  .controls input[type="search"] { min-width: 0; flex: 1 1 100%; }
+  .controls label { flex: 1 1 45%; }
+  .grid { grid-template-columns: 1fr; }
+}
